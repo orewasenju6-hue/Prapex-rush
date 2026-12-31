@@ -1,0 +1,12 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>Apex Rush</title><link rel="manifest" href="manifest.json"><style>body{margin:0;overflow:hidden;background:#000;color:#fff;font:700 16px system-ui,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none}
+#c{width:100vw;height:100dvh;display:block}div,#map,button{box-sizing:border-box}
+#top,#speed,#count,#map,.pad,#nb{position:fixed;text-shadow:0 2px 4px #000}
+#top{top:10px;left:12px;white-space:pre}#map{top:6px;right:6px}#speed{bottom:28px;left:35%;width:30%;text-align:center;font-size:26px}
+#count{top:28%;width:100%;text-align:center;font-size:48px}
+#nb{bottom:14px;left:35%;width:30%;height:8px;background:#fff3}#bar{height:100%;background:#2df}
+button{background:#0008;color:#fff;border:2px solid #fff9;border-radius:14px;font:inherit;padding:14px 18px;touch-action:none}
+.pad{bottom:14px;display:flex;gap:10px}.pad button{width:74px;height:74px;padding:0}
+#menu{position:fixed;inset:0;background:#07090fcc;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:16px}@media(orientation:portrait){#speed{bottom:118px}#nb{bottom:104px}}</style></head><body><canvas id="c"></canvas><div id="top"></div><canvas id="map" width="120" height="100"></canvas><div id="count"></div><div id="speed"></div><div id="nb"><div id="bar"></div></div>
+<div class="pad" style="left:12px"><button data-k="left">◀</button><button data-k="right">▶</button></div>
+<div class="pad" style="right:12px"><button data-k="brake">BRAKE</button><button data-k="nitro">NITRO</button></div>
+<div id="menu"><h1 id="title">APEX RUSH</h1><div id="info">Auto-accelerate. Steer, brake for tight bends, tap NITRO on straights. 3 laps.</div><button id="dry">Race: dry</button><button id="wet">Race: rain</button></div><script src="engine.js"></script><script src="race.js"></script><script>if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js')</script></body></html>
